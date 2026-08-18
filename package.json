@@ -1,0 +1,13 @@
+{
+  "name": "smartscout-design-tokens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartScout design tokens. Source of truth: Figma 'Design System Build 2026'.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.0.0"
+  }
+}
