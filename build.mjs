@@ -70,7 +70,7 @@ await fs.mkdir('dist', { recursive: true });
 await fs.writeFile('dist/variables.css', css);
 await fs.writeFile(
   'dist/webflow-variables.json',
-  JSON.stringify({ generated: new Date().toISOString().slice(0, 10), variables: webflow }, null, 2) + '\n',
+  JSON.stringify({ generated: '2026-12-21', variables: webflow }, null, 2) + '\n',
 );
 await fs.writeFile('dist/tokens.flat.json', JSON.stringify(flat, null, 2) + '\n');
 console.log('build complete');
