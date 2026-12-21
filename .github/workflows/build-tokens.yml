@@ -2,28 +2,40 @@ name: Build design tokens
 
 on:
   push:
-    paths: ['tokens/**']
+    paths: ['tokens/**', 'scripts/**', 'build.mjs', 'package.json']
   pull_request:
-    paths: ['tokens/**']
+    paths: ['tokens/**', 'scripts/**', 'build.mjs', 'package.json']
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && 'write' || 'read' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm ci || npm install
+      - run: npm run validate
       - run: npm run build
+      - name: Check generated output
+        if: github.event_name != 'push' || github.ref != 'refs/heads/main'
+        run: git diff --exit-code -- dist
       - name: Commit built output
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add dist
-          git diff --staged --quiet || git commit -m "chore: rebuild tokens [skip ci]"
+          if git diff --staged --quiet; then
+            echo "dist/ is already up to date"
+            exit 0
+          fi
+          git commit -m "chore: rebuild tokens [skip ci]"
           git push
       - name: Upload as artifact
         uses: actions/upload-artifact@v4

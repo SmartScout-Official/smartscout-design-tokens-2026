@@ -1,81 +1,70 @@
-# SmartScout design tokens
+# SmartScout design tokens (2026)
 
-Machine-readable form of the SmartScout design system.
+**Updated: Dec 2026 · Version: v2026.12**
 
-**Source of truth is Figma**, file `Design System Build 2026`. This repo is the distribution layer.
-Nobody authors tokens here. Values change in Figma, then land here.
+Distribution layer for the **2026 SmartScout Design System**.
 
-## What is in here
+**Source of truth:** Figma (`2026 SmartScout Design System`, file `VFLgwrw3wXmMXPaoTxopzS`) → this GitHub repo → Webflow, Claude, and Grok Bot.
+
+Nobody authors tokens here. Values change in Figma, then land in this repo.
+
+## What is in this repo
 
 | Path | What it is |
 | --- | --- |
-| `tokens/tokens.json` | The tokens, in W3C DTCG format. **The only file a human edits.** |
-| `build.mjs` | Style Dictionary config and two custom formats |
-| `dist/variables.css` | 218 CSS custom properties, light plus a `[data-theme="dark"]` block |
-| `dist/webflow-variables.json` | Flat list with light and dark values, for the Webflow variable import |
-| `dist/tokens.flat.json` | Flat key/value, for anything that wants the simplest possible shape |
+| `DESIGN.md` | Authoritative 2026 spec: colour, type, radius, components, content, motion |
+| `tokens/tokens.json` | W3C DTCG export. Aliases kept. 168 variables, 24 text styles, 10 effect styles, 4 paint styles |
+| `tokens/tokens.resolved.json` | Fully resolved Light and Dark values, with alias traces |
+| `tokens/tokens.css` | CSS custom properties. Light `:root` / `[data-theme="light"]`, Dark `[data-theme="dark"]` / `.theme-dark` |
+| `CLAUDE.md` | Locked rules for Claude |
+| `AGENTS.md` | Locked rules for Grok Bot and other coding agents |
+| `scripts/validate.mjs` | Zero-dependency token checks (`npm run validate`) |
+| `dist/` | Generated companion output. Do not edit by hand |
 
-`dist/` is generated. Do not edit it.
+## Figma ↔ GitHub sync
 
-## Build
+1. Change the value in the Figma file `2026 SmartScout Design System`.
+2. Export `tokens.json`, `tokens.resolved.json`, and `tokens.css`.
+3. Update those files under `tokens/`, and refresh `DESIGN.md` if a rule changed.
+4. Run `npm run validate` and `npm run build`.
+5. Open a pull request. After merge, pin Webflow and agents to the new release tag.
+
+## Webflow
+
+Link the published CSS from **Site Settings → Custom Code → Head**. Pin jsDelivr to a GitHub release tag so production does not float on `main`:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SmartScout-Official/smartscout-design-tokens-2026@v2026.12/tokens/tokens.css">
+```
+
+Then use the custom properties in Webflow styles, for example `var(--surface-page)`, `var(--text-primary)`, `var(--brand-solid)`, `var(--border-inverse)`.
+
+Dark mode is a page-level switch. Set it on the Webflow body or another page wrapper, never on a nested component:
+
+```html
+<body data-theme="dark">
+```
+
+or
+
+```html
+<body class="theme-dark">
+```
+
+Light is the default. `[data-theme="light"]` is also available if a subtree needs to reset.
+
+## Claude and Grok Bot
+
+**Claude Projects / Claude Code.** Add this repository as project knowledge, or clone it and keep `CLAUDE.md` at the repo root. Claude reads `CLAUDE.md` automatically and must follow `DESIGN.md`, `tokens/tokens.resolved.json`, and `tokens/tokens.css`.
+
+**Grok Bot.** Connect or clone `SmartScout-Official/smartscout-design-tokens-2026`. Grok Bot reads `AGENTS.md` plus `DESIGN.md` and the token files, then applies the locked colour, type, radius, line, and button rules.
+
+After a refresh, point both tools at the new commit or release tag so they do not keep a stale copy.
+
+## Validate
 
 ```bash
-npm install
-npm run build
+npm run validate
 ```
 
-The GitHub Action rebuilds `dist/` automatically whenever anything under `tokens/` changes.
-
-## Using the CSS
-
-```html
-<link rel="stylesheet" href="variables.css">
-```
-
-```css
-.card {
-  background: var(--semantic-surface-card);
-  color: var(--semantic-text-primary);
-  border: var(--stroke-hairline) solid var(--semantic-border-default);
-  border-radius: var(--radius-md);
-  padding: var(--spacing-20);
-}
-```
-
-Dark mode is a single attribute on any ancestor:
-
-```html
-<div data-theme="dark"> ... </div>
-```
-
-## Naming
-
-`--{group}-{path}` in kebab case. `semantic/surface/page` becomes `--semantic-surface-page`.
-
-**Prefer `--semantic-*` over `--color-*`.** The `color` group is raw primitives; the `semantic` group
-carries meaning and flips with the theme. Reaching for `--color-purple-500` when you meant
-`--semantic-brand-solid` is the mistake to avoid.
-
-## Things a developer should know
-
-- **Line height is unitless.** `line-height: 1.4`, not pixels, so it scales with font size.
-- **Letter spacing is in `em`** for the same reason.
-- **The `100` step of every secondary colour is a 25% alpha `rgba()`.** It composites against
-  whatever sits behind it, which is why one value works in both themes. Do not flatten it.
-- **CSS cannot transition a gradient.** The primary button hover is a gradient. Cross-fade two
-  stacked backgrounds or animate `background-position`. `--semantic-interaction-hover` is a flat
-  fallback for reduced motion.
-- **Dark mode button labels must be 18px or larger.** `--semantic-brand-on-solid` on
-  `--semantic-brand-solid` is 3.42:1 in dark, which passes for large text only.
-- **Chart colours currently fail 3:1 on light surfaces.** Six of seven. Known and deferred. Do not
-  rely on chart colour alone to convey meaning on a light background yet.
-
-## Changing a value
-
-1. Change it in Figma.
-2. Update `tokens/tokens.json` to match, on a branch.
-3. Open a pull request. The Action rebuilds `dist/` so the diff shows exactly what moved.
-4. Merge.
-
-Step 2 is manual today. It can be automated later with the Figma Variables REST API, which needs a
-Full seat on an Enterprise plan.
+This checks that both JSON files parse, semantic aliases resolve, radius stays on the five allowed values, `border/inverse` Light is `#2C1A5F`, all chart and ink tokens exist, and `tokens.css` has the theme selectors with balanced braces.
