@@ -2,9 +2,9 @@ name: Build design tokens
 
 on:
   push:
-    paths: ['tokens/**']
+    paths: ['tokens/**', 'scripts/**', 'build.mjs', 'package.json']
   pull_request:
-    paths: ['tokens/**']
+    paths: ['tokens/**', 'scripts/**', 'build.mjs', 'package.json']
   workflow_dispatch:
 
 jobs:
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: npm ci || npm install
+      - run: npm run validate
       - run: npm run build
       - name: Commit built output
         if: github.event_name == 'push'

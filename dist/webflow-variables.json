@@ -1,663 +1,761 @@
 {
-  "generated": "2026-08-18",
+  "generated": "2026-12-21",
   "variables": [
     {
-      "name": "color/absolutes/white",
+      "name": "primitives/absolutes/White",
       "type": "color",
-      "light": "#ffffff",
-      "dark": "#ffffff",
+      "light": "#FFFFFF",
+      "dark": "#FFFFFF",
       "description": ""
     },
     {
-      "name": "color/absolutes/black",
+      "name": "primitives/absolutes/Black",
       "type": "color",
       "light": "#000000",
       "dark": "#000000",
       "description": ""
     },
     {
-      "name": "color/neutral/50",
+      "name": "primitives/purple/15",
       "type": "color",
-      "light": "#ededed",
-      "dark": "#ededed",
+      "light": "#FBFBFF",
+      "dark": "#FBFBFF",
+      "description": "Off-white page base"
+    },
+    {
+      "name": "primitives/purple/25",
+      "type": "color",
+      "light": "#F2F3FB",
+      "dark": "#F2F3FB",
+      "description": "Cool secondary surface"
+    },
+    {
+      "name": "primitives/purple/50",
+      "type": "color",
+      "light": "#EDECFF",
+      "dark": "#EDECFF",
       "description": ""
     },
     {
-      "name": "color/neutral/100",
+      "name": "primitives/purple/100",
       "type": "color",
-      "light": "#dedede",
-      "dark": "#dedede",
+      "light": "#E0DDFF",
+      "dark": "#E0DDFF",
+      "description": ""
+    },
+    {
+      "name": "primitives/purple/200",
+      "type": "color",
+      "light": "#CCC6FF",
+      "dark": "#CCC6FF",
+      "description": ""
+    },
+    {
+      "name": "primitives/purple/300",
+      "type": "color",
+      "light": "#B7A4FF",
+      "dark": "#B7A4FF",
+      "description": "Locked brand value"
+    },
+    {
+      "name": "primitives/purple/400",
+      "type": "color",
+      "light": "#9174FF",
+      "dark": "#9174FF",
+      "description": ""
+    },
+    {
+      "name": "primitives/purple/450",
+      "type": "color",
+      "light": "#8257FD",
+      "dark": "#8257FD",
+      "description": "Logo on dark (brand mark). Perceptual midpoint of purple/400 and purple/500; same hex as brand/logo-on-dark (#8257FD)."
+    },
+    {
+      "name": "primitives/purple/500",
+      "type": "color",
+      "light": "#7531FB",
+      "dark": "#7531FB",
+      "description": "Brand primary. Locked."
+    },
+    {
+      "name": "primitives/purple/600",
+      "type": "color",
+      "light": "#5C23CA",
+      "dark": "#5C23CA",
+      "description": ""
+    },
+    {
+      "name": "primitives/purple/700",
+      "type": "color",
+      "light": "#441F94",
+      "dark": "#441F94",
+      "description": ""
+    },
+    {
+      "name": "primitives/purple/800",
+      "type": "color",
+      "light": "#2C1A5F",
+      "dark": "#2C1A5F",
+      "description": ""
+    },
+    {
+      "name": "primitives/purple/850",
+      "type": "color",
+      "light": "#211647",
+      "dark": "#211647",
+      "description": "True midpoint between 800 and 900. Hue-locked to 289.11."
+    },
+    {
+      "name": "primitives/purple/900",
+      "type": "color",
+      "light": "#1A1030",
+      "dark": "#1A1030",
+      "description": "Locked brand value"
+    },
+    {
+      "name": "primitives/neutral/25",
+      "type": "color",
+      "light": "#F6F6F6",
+      "dark": "#F6F6F6",
+      "description": "Lightest neutral. Perceptual midpoint of white and neutral/50. Card and panel fills on a tinted page. Pure zero-chroma: page backgrounds use the tinted purple/15 or purple/25 instead."
+    },
+    {
+      "name": "primitives/neutral/50",
+      "type": "color",
+      "light": "#EDEDED",
+      "dark": "#EDEDED",
+      "description": ""
+    },
+    {
+      "name": "primitives/neutral/75",
+      "type": "color",
+      "light": "#E5E5E5",
+      "dark": "#E5E5E5",
+      "description": "Perceptual midpoint of neutral/50 and neutral/100. Light background tier."
+    },
+    {
+      "name": "primitives/neutral/100",
+      "type": "color",
+      "light": "#DEDEDE",
+      "dark": "#DEDEDE",
       "description": "Original brand gray"
     },
     {
-      "name": "color/neutral/200",
+      "name": "primitives/neutral/150",
       "type": "color",
-      "light": "#d0d0d0",
-      "dark": "#d0d0d0",
+      "light": "#D7D7D7",
+      "dark": "#D7D7D7",
+      "description": "Perceptual midpoint of neutral/100 and neutral/200. Light background tier."
+    },
+    {
+      "name": "primitives/neutral/200",
+      "type": "color",
+      "light": "#D0D0D0",
+      "dark": "#D0D0D0",
       "description": "Original brand gray"
     },
     {
-      "name": "color/neutral/300",
+      "name": "primitives/neutral/250",
       "type": "color",
-      "light": "#b8b8b8",
-      "dark": "#b8b8b8",
+      "light": "#C4C4C4",
+      "dark": "#C4C4C4",
+      "description": "Perceptual midpoint of neutral/200 and neutral/300. Light background tier."
+    },
+    {
+      "name": "primitives/neutral/300",
+      "type": "color",
+      "light": "#B8B8B8",
+      "dark": "#B8B8B8",
       "description": ""
     },
     {
-      "name": "color/neutral/400",
+      "name": "primitives/neutral/400",
       "type": "color",
-      "light": "#9a9a9a",
-      "dark": "#9a9a9a",
+      "light": "#9A9A9A",
+      "dark": "#9A9A9A",
       "description": ""
     },
     {
-      "name": "color/neutral/500",
+      "name": "primitives/neutral/500",
       "type": "color",
-      "light": "#7d7d7d",
-      "dark": "#7d7d7d",
-      "description": "Original brand gray. Large text only on white (3.99:1)"
+      "light": "#7D7D7D",
+      "dark": "#7D7D7D",
+      "description": "Original brand gray. First step usable for large text on white."
     },
     {
-      "name": "color/neutral/600",
+      "name": "primitives/neutral/600",
       "type": "color",
       "light": "#626262",
       "dark": "#626262",
-      "description": "First AA-safe step for body text on white (5.91:1)"
+      "description": "First AA-safe step for body text on white (6.10:1)"
     },
     {
-      "name": "color/neutral/700",
+      "name": "primitives/neutral/700",
       "type": "color",
       "light": "#484848",
       "dark": "#484848",
       "description": ""
     },
     {
-      "name": "color/neutral/800",
+      "name": "primitives/neutral/800",
       "type": "color",
       "light": "#303030",
       "dark": "#303030",
       "description": ""
     },
     {
-      "name": "color/neutral/900",
+      "name": "primitives/neutral/900",
       "type": "color",
-      "light": "#1e1e1e",
-      "dark": "#1e1e1e",
+      "light": "#1E1E1E",
+      "dark": "#1E1E1E",
       "description": "Original brand gray"
     },
     {
-      "name": "color/neutral/950",
+      "name": "primitives/neutral/950",
       "type": "color",
       "light": "#121212",
       "dark": "#121212",
       "description": ""
     },
     {
-      "name": "color/purple/15",
+      "name": "primitives/brand/logo-on-dark",
       "type": "color",
-      "light": "#fbfbff",
-      "dark": "#fbfbff",
-      "description": "Off-white page base"
+      "light": "#8257FD",
+      "dark": "#8257FD",
+      "description": "Logo mark colour on dark surfaces ONLY. Not a ramp step and not a general-purpose purple. Perceptual midpoint of purple/400 and purple/500 on the 289.11 hue lock. Clears 3:1 on every dark surface: 4.08:1 on purple/900, 3.72:1 on purple/850, 3.33:1 on purple/800, 4.73:1 on black. purple/500 only reaches 2.53:1 on purple/800, which is why this exists."
     },
     {
-      "name": "color/purple/25",
+      "name": "primitives/accent/Neon",
       "type": "color",
-      "light": "#f2f3fb",
-      "dark": "#f2f3fb",
-      "description": "Cool secondary surface"
+      "light": "#D6F26B",
+      "dark": "#D6F26B",
+      "description": "Dark mode only"
     },
     {
-      "name": "color/purple/50",
+      "name": "primitives/red/100",
       "type": "color",
-      "light": "#edecff",
-      "dark": "#edecff",
-      "description": ""
+      "light": "#FF8B8D40",
+      "dark": "#FF8B8D40",
+      "description": "Background tint. 25% alpha of red/400, so it adapts to whatever sits behind it."
     },
     {
-      "name": "color/purple/100",
+      "name": "primitives/red/400",
       "type": "color",
-      "light": "#e0ddff",
-      "dark": "#e0ddff",
-      "description": ""
+      "light": "#FF8B8D",
+      "dark": "#FF8B8D",
+      "description": "Hue 20. Fill and chart series."
     },
     {
-      "name": "color/purple/200",
+      "name": "primitives/red/700",
       "type": "color",
-      "light": "#ccc6ff",
-      "dark": "#ccc6ff",
-      "description": ""
+      "light": "#973A3F",
+      "dark": "#973A3F",
+      "description": "Hue 20. Text and outlines."
     },
     {
-      "name": "color/purple/300",
+      "name": "primitives/red/negative-text",
       "type": "color",
-      "light": "#b7a4ff",
-      "dark": "#b7a4ff",
-      "description": "Locked brand value"
+      "light": "#FF3F42",
+      "dark": "#FF3F42",
+      "description": "TEXT ONLY, manual use. Negative or declining values set as text. Not a ramp step, not a status colour, not a chart series, never a fill or a border. 3.37:1 on the light page, so it passes for 18px and larger only. For negative text below 18px use red/700 (#973A3F, 6.80:1)."
     },
     {
-      "name": "color/purple/400",
+      "name": "primitives/lime/100",
       "type": "color",
-      "light": "#9174ff",
-      "dark": "#9174ff",
-      "description": ""
+      "light": "#84A60040",
+      "dark": "#84A60040",
+      "description": "Background tint. 25% alpha of lime/400, so it adapts to whatever sits behind it."
     },
     {
-      "name": "color/purple/500",
+      "name": "primitives/lime/400",
       "type": "color",
-      "light": "#7531fb",
-      "dark": "#7531fb",
-      "description": "BRAND PRIMARY. Locked."
+      "light": "#84A600",
+      "dark": "#84A600",
+      "description": "Hue 120. Fill and chart series."
     },
     {
-      "name": "color/purple/600",
-      "type": "color",
-      "light": "#5c23ca",
-      "dark": "#5c23ca",
-      "description": ""
-    },
-    {
-      "name": "color/purple/700",
-      "type": "color",
-      "light": "#441f94",
-      "dark": "#441f94",
-      "description": ""
-    },
-    {
-      "name": "color/purple/800",
-      "type": "color",
-      "light": "#2c1a5f",
-      "dark": "#2c1a5f",
-      "description": ""
-    },
-    {
-      "name": "color/purple/850",
-      "type": "color",
-      "light": "#211647",
-      "dark": "#211647",
-      "description": ""
-    },
-    {
-      "name": "color/purple/900",
-      "type": "color",
-      "light": "#1a1030",
-      "dark": "#1a1030",
-      "description": "Locked brand value"
-    },
-    {
-      "name": "color/accent/neon",
-      "type": "color",
-      "light": "#d6f26b",
-      "dark": "#d6f26b",
-      "description": "DARK MODE ONLY"
-    },
-    {
-      "name": "color/red/100",
-      "type": "color",
-      "light": "#ff8b8d40",
-      "dark": "#ff8b8d40",
-      "description": "25% alpha of red.400"
-    },
-    {
-      "name": "color/red/400",
-      "type": "color",
-      "light": "#ff8b8d",
-      "dark": "#ff8b8d",
-      "description": ""
-    },
-    {
-      "name": "color/red/700",
-      "type": "color",
-      "light": "#973a3f",
-      "dark": "#973a3f",
-      "description": "4.5:1+ on red.100"
-    },
-    {
-      "name": "color/amber/100",
-      "type": "color",
-      "light": "#ffd85840",
-      "dark": "#ffd85840",
-      "description": "25% alpha of amber.400"
-    },
-    {
-      "name": "color/amber/400",
-      "type": "color",
-      "light": "#ffd858",
-      "dark": "#ffd858",
-      "description": ""
-    },
-    {
-      "name": "color/amber/700",
-      "type": "color",
-      "light": "#916700",
-      "dark": "#916700",
-      "description": "4.5:1+ on amber.100"
-    },
-    {
-      "name": "color/lime/100",
-      "type": "color",
-      "light": "#84a60040",
-      "dark": "#84a60040",
-      "description": "25% alpha of lime.400"
-    },
-    {
-      "name": "color/lime/400",
-      "type": "color",
-      "light": "#84a600",
-      "dark": "#84a600",
-      "description": ""
-    },
-    {
-      "name": "color/lime/700",
+      "name": "primitives/lime/700",
       "type": "color",
       "light": "#435500",
       "dark": "#435500",
-      "description": "4.5:1+ on lime.100"
+      "description": "Hue 120. Text and outlines."
     },
     {
-      "name": "color/green/100",
+      "name": "primitives/sky/100",
       "type": "color",
-      "light": "#61dfad40",
-      "dark": "#61dfad40",
-      "description": "25% alpha of green.400"
+      "light": "#59D5FF40",
+      "dark": "#59D5FF40",
+      "description": "Background tint. 25% alpha of sky/400, so it adapts to whatever sits behind it."
     },
     {
-      "name": "color/green/400",
+      "name": "primitives/sky/400",
       "type": "color",
-      "light": "#61dfad",
-      "dark": "#61dfad",
-      "description": ""
+      "light": "#59D5FF",
+      "dark": "#59D5FF",
+      "description": "Hue 224. Fill and chart series."
     },
     {
-      "name": "color/green/700",
-      "type": "color",
-      "light": "#007b57",
-      "dark": "#007b57",
-      "description": "4.5:1+ on green.100"
-    },
-    {
-      "name": "color/sky/100",
-      "type": "color",
-      "light": "#59d5ff40",
-      "dark": "#59d5ff40",
-      "description": "25% alpha of sky.400"
-    },
-    {
-      "name": "color/sky/400",
-      "type": "color",
-      "light": "#59d5ff",
-      "dark": "#59d5ff",
-      "description": ""
-    },
-    {
-      "name": "color/sky/700",
+      "name": "primitives/sky/700",
       "type": "color",
       "light": "#007493",
       "dark": "#007493",
-      "description": "4.5:1+ on sky.100"
+      "description": "Text and outlines. Guaranteed 4.5:1 on its own /100 tint."
     },
     {
-      "name": "color/magenta/100",
+      "name": "primitives/amber/100",
       "type": "color",
-      "light": "#e869ce40",
-      "dark": "#e869ce40",
-      "description": "25% alpha of magenta.400"
+      "light": "#FFD85840",
+      "dark": "#FFD85840",
+      "description": "Background tint. 25% alpha of amber/400, so it adapts to whatever sits behind it."
     },
     {
-      "name": "color/magenta/400",
+      "name": "primitives/amber/400",
       "type": "color",
-      "light": "#e869ce",
-      "dark": "#e869ce",
-      "description": ""
+      "light": "#FFD858",
+      "dark": "#FFD858",
+      "description": "Hue 92. Fill and chart series."
     },
     {
-      "name": "color/magenta/700",
+      "name": "primitives/amber/700",
       "type": "color",
-      "light": "#860e6e",
-      "dark": "#860e6e",
-      "description": "4.5:1+ on magenta.100"
+      "light": "#916700",
+      "dark": "#916700",
+      "description": "Text and outlines. Guaranteed 4.5:1 on its own /100 tint."
+    },
+    {
+      "name": "primitives/magenta/100",
+      "type": "color",
+      "light": "#E869CE40",
+      "dark": "#E869CE40",
+      "description": "Background tint. 25% alpha of magenta/400, so it adapts to whatever sits behind it."
+    },
+    {
+      "name": "primitives/magenta/400",
+      "type": "color",
+      "light": "#E869CE",
+      "dark": "#E869CE",
+      "description": "Hue 337. Fill and chart series."
+    },
+    {
+      "name": "primitives/magenta/700",
+      "type": "color",
+      "light": "#860E6E",
+      "dark": "#860E6E",
+      "description": "Hue 337. Text and outlines."
+    },
+    {
+      "name": "primitives/green/100",
+      "type": "color",
+      "light": "#61DFAD40",
+      "dark": "#61DFAD40",
+      "description": "Background tint. 25% alpha of green/400, so it adapts to whatever sits behind it."
+    },
+    {
+      "name": "primitives/green/400",
+      "type": "color",
+      "light": "#61DFAD",
+      "dark": "#61DFAD",
+      "description": "Hue 164. Fill and chart series."
+    },
+    {
+      "name": "primitives/green/700",
+      "type": "color",
+      "light": "#007B57",
+      "dark": "#007B57",
+      "description": "Text and outlines. Guaranteed 4.5:1 on its own /100 tint."
+    },
+    {
+      "name": "primitives/white/25",
+      "type": "color",
+      "light": "#FFFFFF40",
+      "dark": "#FFFFFF40",
+      "description": "Pure white at 25% opacity (rgba(255,255,255,0.25)) for dark-mode dividers and borders."
     },
     {
       "name": "semantic/surface/page",
       "type": "color",
-      "light": "#fbfbff",
-      "dark": "#1a1030",
-      "description": "Default page background. Never use pure white."
+      "light": "#FBFBFF",
+      "dark": "#1A1030",
+      "description": "Default page background"
     },
     {
       "name": "semantic/surface/sunken",
       "type": "color",
-      "light": "#f2f3fb",
-      "dark": "#2c1a5f",
+      "light": "#F2F3FB",
+      "dark": "#2C1A5F",
       "description": "Alternating section background"
     },
     {
       "name": "semantic/surface/card",
       "type": "color",
-      "light": "#ffffff",
-      "dark": "#1e1e1e",
+      "light": "#FFFFFF",
+      "dark": "#1E1E1E",
       "description": "Cards and raised panels"
     },
     {
       "name": "semantic/surface/inverse",
       "type": "color",
       "light": "#121212",
-      "dark": "#ffffff",
-      "description": "Inverted surface"
+      "dark": "#FFFFFF",
+      "description": "Inverted surface. Black in light, white in dark."
     },
     {
       "name": "semantic/text/primary",
       "type": "color",
-      "light": "#1e1e1e",
-      "dark": "#ffffff",
+      "light": "#1E1E1E",
+      "dark": "#FFFFFF",
       "description": "Body and heading copy"
     },
     {
       "name": "semantic/text/secondary",
       "type": "color",
       "light": "#626262",
-      "dark": "#d0d0d0",
-      "description": "Supporting copy"
+      "dark": "#D0D0D0",
+      "description": "Supporting copy. 6.10:1 on white."
     },
     {
       "name": "semantic/text/muted",
       "type": "color",
-      "light": "#7d7d7d",
-      "dark": "#b8b8b8",
-      "description": "Large or non-essential copy only"
+      "light": "#7D7D7D",
+      "dark": "#B8B8B8",
+      "description": "Large or non-essential copy. One step dimmer than text/secondary in both modes."
     },
     {
       "name": "semantic/text/brand",
       "type": "color",
-      "light": "#7531fb",
-      "dark": "#9174ff",
+      "light": "#7531FB",
+      "dark": "#9174FF",
       "description": "Brand-coloured text and icons"
     },
     {
       "name": "semantic/text/on-inverse",
       "type": "color",
-      "light": "#ffffff",
+      "light": "#FFFFFF",
       "dark": "#000000",
-      "description": "Content on surface.inverse"
+      "description": "Content sitting on surface/inverse."
     },
     {
       "name": "semantic/text/on-subtle",
       "type": "color",
-      "light": "#5c23ca",
-      "dark": "#b7a4ff",
-      "description": "Content on brand.subtle (6.42:1 light)"
+      "light": "#5C23CA",
+      "dark": "#B7A4FF",
+      "description": "Content on brand/subtle. purple/600 in light gives 6.42:1 on purple/100."
     },
     {
       "name": "semantic/text/on-emphasis",
       "type": "color",
-      "light": "#5c23ca",
-      "dark": "#e0ddff",
-      "description": "Content on brand.emphasis (5.14:1 light)"
+      "light": "#5C23CA",
+      "dark": "#E0DDFF",
+      "description": "Content on brand/emphasis."
     },
     {
       "name": "semantic/border/subtle",
       "type": "color",
-      "light": "#dedede",
+      "light": "#DEDEDE",
       "dark": "#303030",
       "description": "Dividers and hairlines"
     },
     {
       "name": "semantic/border/default",
       "type": "color",
-      "light": "#d0d0d0",
+      "light": "#D0D0D0",
       "dark": "#484848",
       "description": "Input and card borders"
     },
     {
       "name": "semantic/border/inverse",
       "type": "color",
-      "light": "#121212",
-      "dark": "#ffffff",
+      "light": "#2C1A5F",
+      "dark": "#FFFFFF",
       "description": "Outline button borders"
     },
     {
       "name": "semantic/brand/solid",
       "type": "color",
-      "light": "#7531fb",
-      "dark": "#9174ff",
+      "light": "#7531FB",
+      "dark": "#9174FF",
       "description": "Primary brand fill"
     },
     {
       "name": "semantic/brand/on-solid",
       "type": "color",
-      "light": "#ffffff",
-      "dark": "#ffffff",
-      "description": "Label on brand.solid"
+      "light": "#FFFFFF",
+      "dark": "#FFFFFF",
+      "description": "Label colour on brand/solid"
     },
     {
       "name": "semantic/brand/subtle",
       "type": "color",
-      "light": "#e0ddff",
-      "dark": "#441f94",
+      "light": "#E0DDFF",
+      "dark": "#441F94",
       "description": "Tinted brand background"
     },
     {
       "name": "semantic/brand/emphasis",
       "type": "color",
-      "light": "#ccc6ff",
-      "dark": "#5c23ca",
+      "light": "#CCC6FF",
+      "dark": "#5C23CA",
       "description": "Heavier chip weight. Inverts between modes by design."
+    },
+    {
+      "name": "semantic/brand/logo-on-dark",
+      "type": "color",
+      "light": "#7531FB",
+      "dark": "#8257FD",
+      "description": "Logo mark on dark surfaces. Light mode uses the standard brand purple; dark mode uses the lightened logo value."
     },
     {
       "name": "semantic/accent/solid",
       "type": "color",
-      "light": "#7531fb",
-      "dark": "#d6f26b",
+      "light": "#7531FB",
+      "dark": "#D6F26B",
       "description": "Accent moment. Neon is dark mode only."
-    },
-    {
-      "name": "semantic/interaction/hover",
-      "type": "color",
-      "light": "#9174ff",
-      "dark": "#b7a4ff",
-      "description": "Flat fallback for the gradient hover"
-    },
-    {
-      "name": "semantic/interaction/pressed",
-      "type": "color",
-      "light": "#b7a4ff",
-      "dark": "#ccc6ff",
-      "description": "Lightening model, deliberate"
-    },
-    {
-      "name": "semantic/interaction/focus",
-      "type": "color",
-      "light": "#5c23ca",
-      "dark": "#d6f26b",
-      "description": "Focus ring. Requires a 2px gap from the component."
-    },
-    {
-      "name": "semantic/interaction/disabled-surface",
-      "type": "color",
-      "light": "#ededed",
-      "dark": "#303030",
-      "description": ""
-    },
-    {
-      "name": "semantic/interaction/disabled-content",
-      "type": "color",
-      "light": "#7d7d7d",
-      "dark": "#7d7d7d",
-      "description": "3.52:1 light / 3.21:1 dark"
     },
     {
       "name": "semantic/status/success",
       "type": "color",
-      "light": "#61dfad",
-      "dark": "#61dfad",
-      "description": ""
+      "light": "#61DFAD",
+      "dark": "#61DFAD",
+      "description": "Success solid fill"
     },
     {
       "name": "semantic/status/success-bg",
       "type": "color",
-      "light": "#61dfad40",
-      "dark": "#61dfad40",
-      "description": "Alpha tint. One value serves both modes."
+      "light": "#61DFAD40",
+      "dark": "#61DFAD40",
+      "description": "25% alpha tint. Composites over whatever surface it sits on, so one value serves both modes."
     },
     {
       "name": "semantic/status/success-text",
       "type": "color",
-      "light": "#007b57",
-      "dark": "#61dfad",
-      "description": "4.51:1 light / 6.19:1 dark"
+      "light": "#007B57",
+      "dark": "#61DFAD",
+      "description": "Text on status/success-bg. Deep in light, bright in dark."
     },
     {
       "name": "semantic/status/error",
       "type": "color",
-      "light": "#ff8b8d",
-      "dark": "#ff8b8d",
-      "description": ""
+      "light": "#FF8B8D",
+      "dark": "#FF8B8D",
+      "description": "Error signal."
     },
     {
       "name": "semantic/status/error-bg",
       "type": "color",
-      "light": "#ff8b8d40",
-      "dark": "#ff8b8d40",
-      "description": "Alpha tint. One value serves both modes."
+      "light": "#FF8B8D40",
+      "dark": "#FF8B8D40",
+      "description": "25% alpha tint. Composites over whatever surface it sits on, so one value serves both modes."
     },
     {
       "name": "semantic/status/error-text",
       "type": "color",
-      "light": "#973a3f",
-      "dark": "#ff8b8d",
-      "description": "5.61:1 light / 5.00:1 dark"
+      "light": "#973A3F",
+      "dark": "#FF8B8D",
+      "description": "Text on status/error-bg. Deep in light, bright in dark."
     },
     {
       "name": "semantic/status/warning",
       "type": "color",
-      "light": "#ffd858",
-      "dark": "#ffd858",
-      "description": ""
+      "light": "#FFD858",
+      "dark": "#FFD858",
+      "description": "Warning solid fill"
     },
     {
       "name": "semantic/status/warning-bg",
       "type": "color",
-      "light": "#ffd85840",
-      "dark": "#ffd85840",
-      "description": "Alpha tint. One value serves both modes."
+      "light": "#FFD85840",
+      "dark": "#FFD85840",
+      "description": "25% alpha tint. Composites over whatever surface it sits on, so one value serves both modes."
     },
     {
       "name": "semantic/status/warning-text",
       "type": "color",
       "light": "#916700",
-      "dark": "#ffd858",
-      "description": "4.54:1 light / 6.89:1 dark"
+      "dark": "#FFD858",
+      "description": "Text on status/warning-bg. Deep in light, bright in dark."
     },
     {
       "name": "semantic/status/info",
       "type": "color",
-      "light": "#59d5ff",
-      "dark": "#59d5ff",
-      "description": ""
+      "light": "#59D5FF",
+      "dark": "#59D5FF",
+      "description": "Info solid fill"
     },
     {
       "name": "semantic/status/info-bg",
       "type": "color",
-      "light": "#59d5ff40",
-      "dark": "#59d5ff40",
-      "description": "Alpha tint. One value serves both modes."
+      "light": "#59D5FF40",
+      "dark": "#59D5FF40",
+      "description": "25% alpha tint. Composites over whatever surface it sits on, so one value serves both modes."
     },
     {
       "name": "semantic/status/info-text",
       "type": "color",
       "light": "#007493",
-      "dark": "#59d5ff",
-      "description": "4.56:1 light / 6.08:1 dark"
+      "dark": "#59D5FF",
+      "description": "Text on status/info-bg. Deep in light, bright in dark."
     },
     {
       "name": "semantic/chart/1",
       "type": "color",
-      "light": "#9174ff",
-      "dark": "#9174ff",
-      "description": "First series. Use in order, do not skip."
+      "light": "#9174FF",
+      "dark": "#9174FF",
+      "description": "Chart series 1 (Purple) — 400 graphic fill/stroke. Use in strict 1-7 order."
     },
     {
       "name": "semantic/chart/2",
       "type": "color",
-      "light": "#ff8b8d",
-      "dark": "#ff8b8d",
-      "description": ""
+      "light": "#FF8B8D",
+      "dark": "#FF8B8D",
+      "description": "Chart series 2 (Coral/Red) — 400 graphic fill/stroke. Use in strict 1-7 order."
     },
     {
       "name": "semantic/chart/3",
       "type": "color",
-      "light": "#ffd858",
-      "dark": "#ffd858",
-      "description": ""
+      "light": "#84A600",
+      "dark": "#84A600",
+      "description": "Chart series 3 (Lime Green) — 400 graphic fill/stroke. Use in strict 1-7 order."
     },
     {
       "name": "semantic/chart/4",
       "type": "color",
-      "light": "#84a600",
-      "dark": "#84a600",
-      "description": ""
+      "light": "#59D5FF",
+      "dark": "#59D5FF",
+      "description": "Chart series 4 (Sky Blue) — 400 graphic fill/stroke. Use in strict 1-7 order."
     },
     {
       "name": "semantic/chart/5",
       "type": "color",
-      "light": "#59d5ff",
-      "dark": "#59d5ff",
-      "description": ""
+      "light": "#FFD858",
+      "dark": "#FFD858",
+      "description": "Chart series 5 (Amber/Yellow) — 400 graphic fill/stroke. Use in strict 1-7 order."
     },
     {
       "name": "semantic/chart/6",
       "type": "color",
-      "light": "#e869ce",
-      "dark": "#e869ce",
-      "description": "Separation drops here"
+      "light": "#E869CE",
+      "dark": "#E869CE",
+      "description": "Chart series 6 (Magenta) — 400 graphic fill/stroke. Use in strict 1-7 order."
     },
     {
       "name": "semantic/chart/7",
       "type": "color",
-      "light": "#61dfad",
-      "dark": "#61dfad",
-      "description": "Pair with shape or label; colour alone is not safe"
+      "light": "#61DFAD",
+      "dark": "#61DFAD",
+      "description": "Chart series 7 (Mint Green) — 400 graphic fill/stroke. Use in strict 1-7 order."
     },
     {
-      "name": "font/family/display",
-      "type": "fontFamily",
-      "light": "Poppins",
-      "dark": "Poppins",
-      "description": ""
+      "name": "semantic/chart/1-ink",
+      "type": "color",
+      "light": "#441F94",
+      "dark": "#9174FF",
+      "description": "Chart series 1 (Purple) — 700 text ink for light-mode labels &amp; numeric callouts; 400 on dark."
     },
     {
-      "name": "font/family/body",
-      "type": "fontFamily",
-      "light": "Inter",
-      "dark": "Inter",
-      "description": ""
+      "name": "semantic/chart/2-ink",
+      "type": "color",
+      "light": "#973A3F",
+      "dark": "#FF8B8D",
+      "description": "Chart series 2 (Coral/Red) — 700 text ink for light-mode labels &amp; numeric callouts; 400 on dark."
     },
     {
-      "name": "font/family/mono",
-      "type": "fontFamily",
-      "light": "JetBrains Mono",
-      "dark": "JetBrains Mono",
-      "description": ""
+      "name": "semantic/chart/3-ink",
+      "type": "color",
+      "light": "#435500",
+      "dark": "#84A600",
+      "description": "Chart series 3 (Lime Green) — 700 text ink for light-mode labels &amp; numeric callouts; 400 on dark."
     },
     {
-      "name": "font/weight/regular",
-      "type": "fontWeight",
-      "light": 400,
-      "dark": 400,
-      "description": ""
+      "name": "semantic/chart/4-ink",
+      "type": "color",
+      "light": "#007493",
+      "dark": "#59D5FF",
+      "description": "Chart series 4 (Sky Blue) — 700 text ink for light-mode labels &amp; numeric callouts; 400 on dark."
     },
     {
-      "name": "font/weight/medium",
-      "type": "fontWeight",
-      "light": 500,
-      "dark": 500,
-      "description": ""
+      "name": "semantic/chart/5-ink",
+      "type": "color",
+      "light": "#916700",
+      "dark": "#FFD858",
+      "description": "Chart series 5 (Amber/Yellow) — 700 text ink for light-mode labels &amp; numeric callouts; 400 on dark."
     },
     {
-      "name": "font/weight/semibold",
-      "type": "fontWeight",
-      "light": 600,
-      "dark": 600,
-      "description": ""
+      "name": "semantic/chart/6-ink",
+      "type": "color",
+      "light": "#860E6E",
+      "dark": "#E869CE",
+      "description": "Chart series 6 (Magenta) — 700 text ink for light-mode labels &amp; numeric callouts; 400 on dark."
+    },
+    {
+      "name": "semantic/chart/7-ink",
+      "type": "color",
+      "light": "#007B57",
+      "dark": "#61DFAD",
+      "description": "Chart series 7 (Mint Green) — 700 text ink for light-mode labels &amp; numeric callouts; 400 on dark."
+    },
+    {
+      "name": "semantic/interaction/hover",
+      "type": "color",
+      "light": "#9174FF",
+      "dark": "#B7A4FF",
+      "description": "Flat fallback for the gradient hover. Use where a gradient is impractical or motion is reduced."
+    },
+    {
+      "name": "semantic/interaction/pressed",
+      "type": "color",
+      "light": "#B7A4FF",
+      "dark": "#CCC6FF",
+      "description": "Flat lighter fill. Light purple/300; Dark steps one further to purple/200 so hover and pressed stay distinct."
+    },
+    {
+      "name": "semantic/interaction/focus",
+      "type": "color",
+      "light": "#5C23CA",
+      "dark": "#D6F26B",
+      "description": "Focus ring. Requires a 2px gap between ring and component so the ring reads against the page, not the fill."
+    },
+    {
+      "name": "semantic/interaction/disabled-surface",
+      "type": "color",
+      "light": "#EDEDED",
+      "dark": "#303030",
+      "description": "Disabled fill"
+    },
+    {
+      "name": "semantic/interaction/disabled-content",
+      "type": "color",
+      "light": "#7D7D7D",
+      "dark": "#7D7D7D",
+      "description": "Disabled label and icon. 3.52:1 light, 3.21:1 dark. Perceivable but clearly inactive."
+    },
+    {
+      "name": "semantic/tag/on-base-bg",
+      "type": "color",
+      "light": "#E0DDFF",
+      "dark": "#5C23CA",
+      "description": "Tag pill background on base page surface (purple/15 light, purple/900 dark)."
+    },
+    {
+      "name": "semantic/tag/on-base-text",
+      "type": "color",
+      "light": "#5C23CA",
+      "dark": "#CCC6FF",
+      "description": "Tag pill label on base page surface (6.26:1 AA light)."
+    },
+    {
+      "name": "semantic/tag/on-sunken-bg",
+      "type": "color",
+      "light": "#CCC6FF",
+      "dark": "#1A1030",
+      "description": "Tag pill background on sunken surface (purple/25 light, purple/800 dark)."
+    },
+    {
+      "name": "semantic/tag/on-sunken-text",
+      "type": "color",
+      "light": "#441F94",
+      "dark": "#CCC6FF",
+      "description": "Tag pill label on sunken surface (7.00:1 AAA light)."
     },
     {
       "name": "spacing/0",
@@ -678,7 +776,7 @@
       "type": "dimension",
       "light": "4px",
       "dark": "4px",
-      "description": ""
+      "description": "Component-scale spacing. Added because the component library already used this value 39 times with no token to express it."
     },
     {
       "name": "spacing/5",
@@ -692,7 +790,7 @@
       "type": "dimension",
       "light": "8px",
       "dark": "8px",
-      "description": ""
+      "description": "Component-scale spacing. Added because the component library already used this value 78 times with no token to express it."
     },
     {
       "name": "spacing/10",
@@ -706,7 +804,7 @@
       "type": "dimension",
       "light": "12px",
       "dark": "12px",
-      "description": ""
+      "description": "Component-scale spacing. Added because the component library already used this value 36 times with no token to express it."
     },
     {
       "name": "spacing/15",
@@ -807,20 +905,6 @@
       "description": ""
     },
     {
-      "name": "radius/lg",
-      "type": "dimension",
-      "light": "15px",
-      "dark": "15px",
-      "description": ""
-    },
-    {
-      "name": "radius/xl",
-      "type": "dimension",
-      "light": "20px",
-      "dark": "20px",
-      "description": ""
-    },
-    {
       "name": "radius/full",
       "type": "dimension",
       "light": "9999px",
@@ -832,7 +916,7 @@
       "type": "dimension",
       "light": "1px",
       "dark": "1px",
-      "description": ""
+      "description": "Was stroke/Breaker"
     },
     {
       "name": "stroke/default",
@@ -849,228 +933,249 @@
       "description": ""
     },
     {
-      "name": "duration/instant",
-      "type": "duration",
-      "light": "0ms",
-      "dark": "0ms",
-      "description": ""
-    },
-    {
-      "name": "duration/fast",
-      "type": "duration",
-      "light": "120ms",
-      "dark": "120ms",
-      "description": ""
-    },
-    {
-      "name": "duration/normal",
-      "type": "duration",
-      "light": "200ms",
-      "dark": "200ms",
-      "description": ""
-    },
-    {
-      "name": "duration/slow",
-      "type": "duration",
-      "light": "320ms",
-      "dark": "320ms",
-      "description": ""
-    },
-    {
-      "name": "duration/slower",
-      "type": "duration",
-      "light": "480ms",
-      "dark": "480ms",
-      "description": ""
-    },
-    {
-      "name": "easing/standard",
-      "type": "cubicBezier",
-      "light": "cubic-bezier(0.2, 0, 0, 1)",
-      "dark": "cubic-bezier(0.2, 0, 0, 1)",
-      "description": ""
-    },
-    {
-      "name": "easing/decelerate",
-      "type": "cubicBezier",
-      "light": "cubic-bezier(0, 0, 0, 1)",
-      "dark": "cubic-bezier(0, 0, 0, 1)",
-      "description": ""
-    },
-    {
-      "name": "easing/accelerate",
-      "type": "cubicBezier",
-      "light": "cubic-bezier(0.3, 0, 1, 1)",
-      "dark": "cubic-bezier(0.3, 0, 1, 1)",
-      "description": ""
-    },
-    {
-      "name": "easing/emphasised",
-      "type": "cubicBezier",
-      "light": "cubic-bezier(0.4, 0, 0.2, 1.4)",
-      "dark": "cubic-bezier(0.4, 0, 0.2, 1.4)",
-      "description": ""
-    },
-    {
-      "name": "easing/linear",
-      "type": "cubicBezier",
-      "light": "linear",
-      "dark": "linear",
-      "description": ""
-    },
-    {
       "name": "breakpoint/mobile",
       "type": "dimension",
       "light": "390px",
       "dark": "390px",
-      "description": ""
+      "description": "Design target for phones"
     },
     {
       "name": "breakpoint/tablet",
       "type": "dimension",
       "light": "810px",
       "dark": "810px",
-      "description": ""
+      "description": "Matches your 810 artboard"
     },
     {
       "name": "breakpoint/desktop",
       "type": "dimension",
       "light": "1440px",
       "dark": "1440px",
-      "description": ""
+      "description": "Primary design width"
     },
     {
       "name": "breakpoint/wide",
       "type": "dimension",
       "light": "1920px",
       "dark": "1920px",
-      "description": ""
+      "description": "Matches your 1920 artboard"
     },
     {
       "name": "opacity/0",
       "type": "number",
       "light": 0,
       "dark": 0,
-      "description": ""
+      "description": "Fully transparent"
     },
     {
       "name": "opacity/5",
       "type": "number",
       "light": 0.05,
       "dark": 0.05,
-      "description": ""
+      "description": "Hover wash over a surface"
     },
     {
       "name": "opacity/10",
       "type": "number",
       "light": 0.1,
       "dark": 0.1,
-      "description": ""
+      "description": "Pressed wash"
     },
     {
       "name": "opacity/25",
       "type": "number",
       "light": 0.25,
       "dark": 0.25,
-      "description": ""
+      "description": "Subtle scrim"
     },
     {
       "name": "opacity/50",
       "type": "number",
       "light": 0.5,
       "dark": 0.5,
-      "description": ""
+      "description": "Disabled content"
     },
     {
       "name": "opacity/75",
       "type": "number",
       "light": 0.75,
       "dark": 0.75,
-      "description": ""
+      "description": "Modal scrim"
     },
     {
       "name": "opacity/90",
       "type": "number",
       "light": 0.9,
       "dark": 0.9,
-      "description": ""
+      "description": "Heavy scrim"
     },
     {
       "name": "opacity/100",
       "type": "number",
       "light": 1,
       "dark": 1,
+      "description": "Fully opaque"
+    },
+    {
+      "name": "typography/fontFamily/display",
+      "type": "fontFamily",
+      "light": "Poppins",
+      "dark": "Poppins",
+      "description": "Headings and display"
+    },
+    {
+      "name": "typography/fontFamily/body",
+      "type": "fontFamily",
+      "light": "Inter",
+      "dark": "Inter",
+      "description": "Body copy and UI"
+    },
+    {
+      "name": "typography/fontFamily/mono",
+      "type": "fontFamily",
+      "light": "JetBrains Mono",
+      "dark": "JetBrains Mono",
+      "description": "Labels and data"
+    },
+    {
+      "name": "typography/fontWeight/regular",
+      "type": "fontWeight",
+      "light": 400,
+      "dark": 400,
       "description": ""
     },
     {
-      "name": "shadow/sm",
-      "type": "shadow",
-      "light": "0 2px 10px 0 rgba(0,0,0,0.08)",
-      "dark": "0 2px 10px 0 rgba(0,0,0,0.08)",
+      "name": "typography/fontWeight/medium",
+      "type": "fontWeight",
+      "light": 500,
+      "dark": 500,
       "description": ""
     },
     {
-      "name": "shadow/md",
-      "type": "shadow",
-      "light": "0 4px 25px -2px rgba(0,0,0,0.10)",
-      "dark": "0 4px 25px -2px rgba(0,0,0,0.10)",
+      "name": "typography/fontWeight/semibold",
+      "type": "fontWeight",
+      "light": 600,
+      "dark": 600,
       "description": ""
     },
     {
-      "name": "shadow/lg",
-      "type": "shadow",
-      "light": "0 8px 24px -4px rgba(0,0,0,0.12)",
-      "dark": "0 8px 24px -4px rgba(0,0,0,0.12)",
+      "name": "typography/fontWeight/italic",
+      "type": "fontWeight",
+      "light": 400,
+      "dark": 400,
       "description": ""
     },
     {
-      "name": "shadow/xl",
-      "type": "shadow",
-      "light": "0 16px 48px -8px rgba(0,0,0,0.14)",
-      "dark": "0 16px 48px -8px rgba(0,0,0,0.14)",
+      "name": "typography/fontSize/6",
+      "type": "dimension",
+      "light": "6px",
+      "dark": "6px",
       "description": ""
     },
     {
-      "name": "shadow/purple-sm",
-      "type": "shadow",
-      "light": "0 0 25px 0 rgba(183,164,255,0.30)",
-      "dark": "0 0 25px 0 rgba(183,164,255,0.30)",
-      "description": "Glow. Not variable-bound; will not track purple.300."
+      "name": "typography/fontSize/8",
+      "type": "dimension",
+      "light": "8px",
+      "dark": "8px",
+      "description": ""
     },
     {
-      "name": "shadow/purple-md",
-      "type": "shadow",
-      "light": "0 0 50px 0 rgba(183,164,255,0.50)",
-      "dark": "0 0 50px 0 rgba(183,164,255,0.50)",
-      "description": "Glow. Not variable-bound."
+      "name": "typography/fontSize/10",
+      "type": "dimension",
+      "light": "10px",
+      "dark": "10px",
+      "description": ""
     },
     {
-      "name": "shadow/purple-left",
-      "type": "shadow",
-      "light": "-7px 7px 50px 0 rgba(183,164,255,0.50)",
-      "dark": "-7px 7px 50px 0 rgba(183,164,255,0.50)",
-      "description": "Directional glow. Not variable-bound."
+      "name": "typography/fontSize/12",
+      "type": "dimension",
+      "light": "12px",
+      "dark": "12px",
+      "description": ""
     },
     {
-      "name": "shadow/purple-right",
-      "type": "shadow",
-      "light": "7px 7px 50px 0 rgba(183,164,255,0.50)",
-      "dark": "7px 7px 50px 0 rgba(183,164,255,0.50)",
-      "description": "Directional glow. Not variable-bound."
+      "name": "typography/fontSize/14",
+      "type": "dimension",
+      "light": "14px",
+      "dark": "14px",
+      "description": ""
     },
     {
-      "name": "shadow/purple-dark-sm",
-      "type": "shadow",
-      "light": "0 0 25px 0 rgba(35,0,191,0.30)",
-      "dark": "0 0 25px 0 rgba(35,0,191,0.30)",
-      "description": "#2300BF sits at hue 270.5, deliberately off the 289.11 lock."
+      "name": "typography/fontSize/16",
+      "type": "dimension",
+      "light": "16px",
+      "dark": "16px",
+      "description": ""
     },
     {
-      "name": "shadow/purple-dark-md",
-      "type": "shadow",
-      "light": "0 0 50px 0 rgba(35,0,191,0.50)",
-      "dark": "0 0 50px 0 rgba(35,0,191,0.50)",
-      "description": "#2300BF sits at hue 270.5, deliberately off the 289.11 lock."
+      "name": "typography/fontSize/18",
+      "type": "dimension",
+      "light": "18px",
+      "dark": "18px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/20",
+      "type": "dimension",
+      "light": "20px",
+      "dark": "20px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/22",
+      "type": "dimension",
+      "light": "22px",
+      "dark": "22px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/24",
+      "type": "dimension",
+      "light": "24px",
+      "dark": "24px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/28",
+      "type": "dimension",
+      "light": "28px",
+      "dark": "28px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/40",
+      "type": "dimension",
+      "light": "40px",
+      "dark": "40px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/52",
+      "type": "dimension",
+      "light": "52px",
+      "dark": "52px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/58",
+      "type": "dimension",
+      "light": "58px",
+      "dark": "58px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/64",
+      "type": "dimension",
+      "light": "64px",
+      "dark": "64px",
+      "description": ""
+    },
+    {
+      "name": "typography/fontSize/96",
+      "type": "dimension",
+      "light": "96px",
+      "dark": "96px",
+      "description": ""
     }
   ]
 }
