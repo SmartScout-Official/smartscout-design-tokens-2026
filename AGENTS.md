@@ -1,5 +1,7 @@
 # SmartScout design rules for coding agents
 
+**Updated: Dec 2026 · Version: v2026.12**
+
 Grok Bot, Claude Code, and other coding agents must enforce these rules on every SmartScout UI, token, or Webflow change.
 
 Read first:

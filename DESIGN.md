@@ -1,5 +1,7 @@
 # SmartScout Design System
 
+**Updated: Dec 2026 · Version: v2026.12**
+
 **Source of truth:** Figma library `2026 SmartScout Design System` (file key `VFLgwrw3wXmMXPaoTxopzS`)
 **This document generated:** 21 December 2026, read directly from the live file after the Steps 1–4 system refresh
 **Contents:** 168 variables across 8 collections · 24 text styles · 10 effect styles · 4 gradient styles · 9 component sets, 75 variants

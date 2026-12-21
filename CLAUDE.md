@@ -1,5 +1,7 @@
 # SmartScout design rules for Claude
 
+**Updated: Dec 2026 · Version: v2026.12**
+
 Read these files before any UI, token, Webflow, or copy change:
 
 - `DESIGN.md` — authoritative 2026 SmartScout Design System spec

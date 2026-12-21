@@ -1,5 +1,7 @@
 # SmartScout design tokens (2026)
 
+**Updated: Dec 2026 · Version: v2026.12**
+
 Distribution layer for the **2026 SmartScout Design System**.
 
 **Source of truth:** Figma (`2026 SmartScout Design System`, file `VFLgwrw3wXmMXPaoTxopzS`) → this GitHub repo → Webflow, Claude, and Grok Bot.
@@ -32,7 +34,7 @@ Nobody authors tokens here. Values change in Figma, then land in this repo.
 Link the published CSS from **Site Settings → Custom Code → Head**. Pin jsDelivr to a GitHub release tag so production does not float on `main`:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SmartScout-Official/smartscout-design-tokens-2026@v2026.1.0/tokens/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/SmartScout-Official/smartscout-design-tokens-2026@v2026.12/tokens/tokens.css">
 ```
 
 Then use the custom properties in Webflow styles, for example `var(--surface-page)`, `var(--text-primary)`, `var(--brand-solid)`, `var(--border-inverse)`.
